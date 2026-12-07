@@ -9,7 +9,6 @@ A modern blog application built with React, Vite, and Tailwind CSS. This project
 - [Built With](#built-with)
 - [Getting Started](#getting-started)
 - [Available Scripts](#available-scripts)
-- [Project Structure](#project-structure)
 - [Author](#author)
 
 ## Overview
@@ -75,23 +74,6 @@ To run this project locally, follow these steps:
 | `npm run preview` | Previews the production build locally |
 | `npm run lint` | Runs ESLint to check code quality |
 
-## Project Structure
-
-```text
-blog-app/
-├── public/
-├── src/
-│   ├── assets/
-│   ├── components/
-│   ├── pages/
-│   ├── App.jsx
-│   └── main.jsx
-├── index.html
-├── package.json
-└── vite.config.js
-```
-
-*Note: The structure above is a suggested example. Adjust it to match your actual project files.*
 
 ## Author
 
